@@ -4,4 +4,4 @@
 
 **How it was checked**
 
-- [ ] Updated the repo's `STATUS.md` / `CLAUDE.md` status if this changes what's next
+- [ ] Updated `STATUS.md` if this changes what's in progress or next
